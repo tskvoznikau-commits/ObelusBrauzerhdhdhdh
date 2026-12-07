@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(ObelusBrauzer)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 REQUIRED COMPONENTS Widgets WebEngineWidgets)
+add_executable(ObelusBrauzer main.cpp)
+target_link_libraries(ObelusBrauzer Qt6::Widgets Qt6::WebEngineWidgets)
+configure_file(${CMAKE_SOURCE_DIR}/icon.jpg ${CMAKE_BINARY_DIR}/icon.jpg COPYONLY)
